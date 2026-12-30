@@ -1,4 +1,4 @@
-# Yaya Design — 个人作品集
+# Yaya Design — 个人作品集模版
 
 ✨ **在线直接打开预览**：https://ufayay66.github.io/yaya-design-portfolio/
 
